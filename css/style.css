@@ -1,0 +1,149 @@
+:root {
+  --cobalt: #2b3fe0;
+  --cobalt-deep: #14197a;
+  --paper: #f3f0ff;
+  --haze: #c9ceff;
+  --sun: #ffd23f;
+  --gutter: clamp(1rem, 3vw, 2rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background: var(--cobalt);
+  color: var(--paper);
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--sun);
+  outline-offset: 3px;
+}
+
+/* Header */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--gutter);
+}
+
+.wordmark {
+  font-weight: 800;
+  font-size: 1.25rem;
+  text-decoration: none;
+}
+
+.site-header ul {
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-header nav a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.site-header nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* Hero */
+.hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 var(--gutter) var(--gutter);
+}
+
+.tagline {
+  max-width: 24ch;
+  margin: 0;
+  font-size: clamp(1.25rem, 2.6vw, 2rem);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.25rem 0 clamp(1.5rem, 5vw, 3rem);
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border: 2px solid var(--paper);
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: var(--paper);
+  color: var(--cobalt);
+}
+
+.btn--primary {
+  background: var(--sun);
+  border-color: var(--sun);
+  color: var(--cobalt-deep);
+}
+
+.btn--primary:hover {
+  background: var(--paper);
+  border-color: var(--paper);
+  color: var(--cobalt);
+}
+
+/* The name: JS splits it into letters and changes their weight and width */
+.name {
+  margin: 0;
+  font-size: clamp(3.25rem, 15vw, 15rem);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  user-select: none;
+  touch-action: none;
+}
+
+.word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.letter {
+  display: inline-block;
+  font-variation-settings: "wght" 380, "wdth" 83;
+  transition: font-variation-settings 120ms linear;
+}
+
+.hint {
+  margin: 0.75rem 0 0;
+  color: var(--haze);
+  font-size: 0.95rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .letter {
+    transition: none;
+  }
+}
