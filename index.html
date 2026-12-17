@@ -1,42 +1,208 @@
 <!doctype html>
-<html lang="en">
+  <html lang="en" class="is-loading"></html>
+  <noscript><style>html.is-loading{overflow:auto}.loader{display:none}</style></noscript>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>FARUQ QUADRI: Portfolio</title>
     <meta
       name="description"
-      content="Portfolio of Your Name, a web developer who builds sites that respond to touch."
+      content="Portfolio of FARUQ QUADRI, a web developer who builds sites that respond to touch."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght,SOFT@9..144,100..900,0..100&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body id="top">
-    <!-- Replace "Your Name" and the tagline with your own words -->
-    <header class="site-header">
-      <a class="wordmark" href="#top">FQ</a>
-      <nav aria-label="Main">
-        <ul>
-          <li><a href="#work">Work</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </header>
+  <body>
+    <div class="loader" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+  <p class="label">( Loading )</p>
+  <div class="loader__row">
+    <p class="label">FARUQ QUADRI: Portfolio</p>
+    <p class="loader__count" aria-hidden="true"><span data-count>0</span><small>%</small></p>
+  </div>
+  <span class="loader__fill"></span>
+</div>
+    <div class="progress" aria-hidden="true"></div>
+    <div class="cursor" aria-hidden="true"><span></span></div>
+    <div class="peek" aria-hidden="true"><i></i><span></span></div>
+    <div class="toast" role="status" aria-live="polite"></div>
 
-    <main class="hero">
+    <nav class="pill" aria-label="Main">
+      <button
+        class="pill__mail"
+        type="button"
+        data-copy="thefaruqquadri@gmail.com"
+        aria-label="Copy my email address"
+      >
+        <svg
+          viewBox="0 0 24 24"
+          width="18"
+          height="18"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <path d="m3 7 9 6 9-6" />
+        </svg>
+      </button>
+      <ul>
+        <li><a href="#top" class="is-active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <header class="hero torn" id="top">
+      <p class="label">( Now showing )</p>
+      <h1 class="name" data-name>FARUQ QUADRI</h1>
       <p class="tagline">I build websites that respond when you touch them.</p>
       <div class="actions">
-        <a class="btn btn--primary" href="#work">See my work</a>
-        <a class="btn" href="#contact">Get in touch</a>
+        <button
+          class="btn btn--gold magnetic"
+          type="button"
+          data-copy="thefaruqquadri@gmail.com"
+        >
+          Say hello
+        </button>
+        <a class="btn btn--arrow magnetic" href="#process">How I work</a>
       </div>
-      <h1 class="name" data-name>FARUQ QUADRI</h1>
-      <p class="hint" data-hint>Hover or move across the name.</p>
+      <p class="hint" data-hint>Hover or drag across the name</p>
+      <div class="hero__bar label">
+        <a href="#about">Act I: About</a>
+        <a href="#process">Act II: The process</a>
+        <span>Local time <time data-clock></time></span>
+        <a class="btn btn--small" href="#about">Take your seat ↓</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="about" id="about">
+        <figure class="polaroid" data-tilt data-cursor="Tilt">
+          <span class="tape"></span>
+          <div
+            class="polaroid__photo"
+            role="img"
+            aria-label="Placeholder for your photo"
+          >
+            <span>.</span>
+          </div>
+          <figcaption>Hi, it’s me.</figcaption>
+        </figure>
+        <div class="about__text">
+          <p class="label">( Prologue )</p>
+          <p class="lead">
+            I’m 912, a web developer who builds
+            <span
+              class="peekable"
+              data-peek="Layouts that hold up on any screen"
+              >interfaces</span
+            >
+            that
+            <span
+              class="peekable"
+              data-peek="Hover states that answer your cursor"
+              >move</span
+            >
+            when you
+            <span class="peekable" data-peek="Taps and drags that feel natural"
+              >touch</span
+            >
+            them.
+          </p>
+          <p class="lead">
+            I just finished HTML, CSS and JavaScript. Now I’m learning git by
+            building this site one small commit at a time.
+          </p>
+          <p class="label label--dim">Hover the highlighted words</p>
+        </div>
+      </section>
+
+      <section class="band torn torn--top" aria-label="Tools I use">
+        <p class="label band__label">( Tools I use )</p>
+        <div class="marquee">
+          <div class="marquee__track">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span
+            ><span>Git</span><span>GitHub</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="process" id="process">
+        <p class="label">( Act II: The process )</p>
+        <p class="process__intro">
+          Big project or small page the process stays the same.
+        </p>
+        <ol class="steps">
+          <li class="step">
+            <b>01</b>
+            <h3>Listen</h3>
+            <p>Work out what the page needs to do and who it is for.</p>
+          </li>
+          <li class="step">
+            <b>02</b>
+            <h3>Sketch</h3>
+            <p>Rough layouts on paper before any code gets written.</p>
+          </li>
+          <li class="step">
+            <b>03</b>
+            <h3>Build</h3>
+            <p>
+              Semantic HTML first then CSS then the JavaScript that adds life.
+            </p>
+          </li>
+          <li class="step">
+            <b>04</b>
+            <h3>Refine</h3>
+            <p>Test on a phone then fix the details that feel off.</p>
+          </li>
+          <li class="step">
+            <b>05</b>
+            <h3>Ship</h3>
+            <p>Commit in small steps then push to GitHub and publish.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="desk" aria-label="On my desk">
+        <p class="label">( On my desk )</p>
+        <div class="board">
+          <p class="note" data-cursor="Drag">
+            Now: learning git by building this very page.
+          </p>
+          <p class="note" data-cursor="Drag">
+            Next: a projects section on its own branch.
+          </p>
+          <p class="note" data-cursor="Drag">
+            Always: small commits with clear messages.
+          </p>
+        </div>
+        <p class="label label--dim">Drag the notes around</p>
+      </section>
+
+      <section class="contact torn torn--top" id="contact">
+        <p class="label">( Contact )</p>
+        <h2>Building something? Let’s talk.</h2>
+        <button
+          class="btn btn--gold magnetic"
+          type="button"
+          data-copy="thefaruqquadri@gmail.com"
+        >
+          Copy my email
+        </button>
+        <footer class="foot label">
+          <span>© 2026 FARUQ QUADRI</span>
+          <a href="#top">Back to top ↑</a>
+        </footer>
+      </section>
     </main>
 
     <script src="js/main.js" defer></script>
